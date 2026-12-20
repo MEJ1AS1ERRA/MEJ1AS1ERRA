@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Santiago Mejía Sierra 👋
 
-<!--
-**MEJ1AS1ERRA/MEJ1AS1ERRA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+University student building projects from the beginning of my career to learn finance with real data, not just theory.
 
-Here are some ideas to get you started:
+### What I'm building
+- **Financial Data Explorer** — CRUD system with real market data from Yahoo Finance
+- Risk analysis with Volatility and Sharpe Ratio
+- Investment strategy (Quality at a Reasonable Price) and return projection with Gordon-Shapiro model
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I'm learning
+Python | Pandas | yfinance | Plotly | Git | GitHub | JSON
+
+### Currently focused on
+Learning how financial data, risk, and investment decisions work in practice, and documenting everything I build.
+
+### Let's connect
+- GitHub: github.com/MEJ1AS1ERRA
